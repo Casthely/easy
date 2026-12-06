@@ -1,7 +1,7 @@
 /*
     Easy Digital 
-    Site v.3.2.1
-    Novembro 2026
+    Site v.3.2.2
+    Dezembro 2026
 */
 
 /*==================== MENU SHOW AND HIDDEN ====================*/
