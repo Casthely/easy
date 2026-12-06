@@ -1,969 +1,1393 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!--==================== UNICONS - Bootstraps Icons & Boxicons ====================-->
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
 
     <!-- Scroll Reveal -->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9"></script>
 
     <!--==================== SWIPER CSS ====================-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
 
     <!--==================== CSS ====================-->
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
 
     <!-- Favicon do site -->
-    <link rel="shortcut icon" href="assets/img/work/Easy-Digital-05-favicon-sem-fundo.png" />
-
+    <link
+      rel="shortcut icon"
+      href="assets/img/work/Easy-Digital-05-favicon-sem-fundo.png"
+    />
 
     <title>Easy Digital</title>
-        <meta name="description" content="Easy Digital: soluções tecnológicas para gestão de impressão e automação de processos empresariais. Outsourcing de multifuncionais, impressoras, scanners e térmicas em Belo Horizonte - MG.">
-            <link rel="canonical" href="https://easydigital.com.br/">
+    <meta
+      name="description"
+      content="Easy Digital: soluções tecnológicas para gestão de impressão e automação de processos empresariais. Outsourcing de multifuncionais, impressoras, scanners e térmicas em Belo Horizonte - MG."
+    />
+    <!-- Open Graph / WhatsApp e redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Easy Digital" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://easydigital.com.br/" />
+    <meta property="og:title" content="Easy Digital" />
+    <meta
+      property="og:description"
+      content="Soluções tecnológicas para gestão de impressão, outsourcing e automação de processos empresariais."
+    />
+    <meta
+      property="og:image"
+      content="https://easydigital.com.br/assets/img/og-image.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Logo da Easy Digital em papel timbrado"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://easydigital.com.br/" />
 
-            <script type="application/ld+json">
-            {
-            "@context": "https://schema.org",
-            "@graph": [
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://easydigital.com.br/#organization",
+            "name": "Easy Digital",
+            "url": "https://easydigital.com.br/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://easydigital.com.br/assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png"
+            },
+            "image": "https://easydigital.com.br/assets/img/work/easy-fachada-predio.png",
+            "description": "Soluções tecnológicas para gestão de impressão e automação de processos empresariais.",
+            "email": "comercial@easydigital.com.br",
+            "telephone": "+55-31-99805-0608",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Av. Olinto Magalhães, 1869 - Dom Bosco",
+              "addressLocality": "Belo Horizonte",
+              "addressRegion": "MG",
+              "addressCountry": "BR"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "+55-31-99805-0608",
+              "email": "comercial@easydigital.com.br",
+              "availableLanguage": "pt-BR"
+            },
+            "sameAs": [
+              "https://www.youtube.com/@EasyDigitaltda",
+              "https://www.instagram.com/easydigitalltda/",
+              "https://x.com/easydigitalltda"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Outsourcing de equipamentos",
+              "itemListElement": [
                 {
-                "@type": "LocalBusiness",
-                "@id": "https://easydigital.com.br/#organization",
-                "name": "Easy Digital",
-                "url": "https://easydigital.com.br/",
-                "logo": "https://easydigital.com.br/assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png",
-                "image": "https://easydigital.com.br/assets/img/work/easy-fachada-predio.jpg",
-                "description": "Soluções tecnológicas para gestão de impressão e automação de processos empresariais.",
-                "email": "comercial@easydigital.com.br",
-                "telephone": "+55-31-97124-8902",
-                "address": {
-                    "@type": "PostalAddress",
-                    "streetAddress": "Av. Olinto Magalhães, 1869 - Dom Bosco",
-                    "addressLocality": "Belo Horizonte",
-                    "addressRegion": "MG",
-                    "addressCountry": "BR"
-                },
-                "sameAs": [
-                    "https://www.youtube.com/@EasyDigitaltda",
-                    "https://www.instagram.com/easydigitalltda/",
-                    "https://x.com/easydigitalltda"
-                ]
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-multifuncionais"
+                  }
                 },
                 {
-                "@type": "WebSite",
-                "@id": "https://easydigital.com.br/#website",
-                "url": "https://easydigital.com.br/",
-                "name": "Easy Digital",
-                "inLanguage": "pt-BR",
-                "publisher": { "@id": "https://easydigital.com.br/#organization" }
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-scanners"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-laptops"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-impressoras"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-termicas"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@id": "https://easydigital.com.br/#servico-leitores"
+                  }
                 }
-            ]
+              ]
             }
-            </script>
-</head>
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://easydigital.com.br/#website",
+            "url": "https://easydigital.com.br/",
+            "name": "Easy Digital",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://easydigital.com.br/#webpage",
+            "url": "https://easydigital.com.br/",
+            "name": "Easy Digital",
+            "description": "Soluções tecnológicas para gestão de impressão e automação de processos empresariais. Outsourcing de multifuncionais, impressoras, scanners e térmicas em Belo Horizonte - MG.",
+            "inLanguage": "pt-BR",
+            "isPartOf": { "@id": "https://easydigital.com.br/#website" },
+            "about": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-multifuncionais",
+            "name": "Multifuncionais",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Equipamentos que unem impressão, cópia e digitalização em um só dispositivo, otimizando espaço e reduzindo custos.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-scanners",
+            "name": "Scanners",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Digitalização rápida e com qualidade, que facilita o arquivamento e a organização das informações.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-laptops",
+            "name": "Laptops",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Laptops potentes e versáteis, com flexibilidade e autonomia para produtividade, estudos ou entretenimento.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-impressoras",
+            "name": "Impressoras",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Impressão de documentos com alta qualidade e precisão, mantendo a eficiência e a organização.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-termicas",
+            "name": "Impressoras térmicas",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Impressoras térmicas para recibos e etiquetas, rápidas e econômicas, usadas em varejo, logística e alimentação.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://easydigital.com.br/#servico-leitores",
+            "name": "Leitores de código de barras e QR code",
+            "serviceType": "Outsourcing de equipamentos",
+            "description": "Leitores que agilizam processos e melhoram a precisão em vendas e estoque.",
+            "url": "https://easydigital.com.br/#service",
+            "provider": { "@id": "https://easydigital.com.br/#organization" }
+          }
+        ]
+      }
+    </script>
+  </head>
 
-<body>
+  <body>
     <!--==================== HEADER ====================-->
     <header id="header" class="header">
-        <nav class="nav container">
+      <nav class="nav container">
+        <a href="#" class="nav__logo align-items-center"> Easy Digital </a>
 
-            <a href="#" class="nav__logo align-items-center">
-                Easy Digital
-            </a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list grid">
+            <li class="nav__item">
+              <a href="#home" class="nav__link active-link" data-scroll-nav="0">
+                <i class="uil uil-estate nav__icon"></i>Home
+              </a>
+            </li>
 
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list grid">
-                    <li class="nav__item">
-                        <a href="#home" class="nav__link active-link" data-scroll-nav="0">
-                            <i class="uil uil-estate nav__icon"></i>Home
-                        </a>
-                    </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link" data-scroll-nav="1">
+                <i class="uil uil-user nav__icon"></i>Easy
+              </a>
+            </li>
 
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link" data-scroll-nav="1">
-                            <i class="uil uil-user nav__icon"></i>Easy
-                        </a>
-                    </li>
+            <li class="nav__item">
+              <a href="#service" class="nav__link" data-scroll-nav="2">
+                <i class="uil uil-briefcase nav__icon"></i>Serviços
+              </a>
+            </li>
 
-                    <li class="nav__item">
-                        <a href="#service" class="nav__link" data-scroll-nav="2">
-                            <i class="uil uil-briefcase nav__icon"></i>Serviços
-                        </a>
-                    </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link" data-scroll-nav="3">
+                <i class="uil uil-file-alt nav__icon"></i>Soluções
+              </a>
+            </li>
 
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link" data-scroll-nav="3">
-                            <i class="uil uil-file-alt nav__icon"></i>Soluções
-                        </a>
-                    </li>
+            <li class="nav__item">
+              <a href="#suporte" class="nav__link" data-scroll-nav="4">
+                <i class="uil uil-scenery nav__icon"></i>Suporte
+              </a>
+            </li>
 
-                    <li class="nav__item">
-                        <a href="#suporte" class="nav__link" data-scroll-nav="4">
-                            <i class="uil uil-scenery nav__icon"></i>Suporte
-                        </a>
-                    </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link" data-scroll-nav="5">
+                <i class="uil uil-scenery nav__icon"></i>Contato
+              </a>
+            </li>
+          </ul>
 
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link" data-scroll-nav="5">
-                            <i class="uil uil-scenery nav__icon"></i>Contato
-                        </a>
-                    </li>
-                </ul>
+          <i class="uil uil-times nav__close bx-spin" id="nav-close"></i>
+        </div>
 
-                <i class="uil uil-times nav__close bx-spin" id="nav-close"></i>
+        <div class="nav__btns">
+          <!-- Theme change button -->
 
-            </div>
+          <i class="uil uil-moon change-theme" id="theme-button"></i>
 
-            <div class="nav__btns">
-
-                <!-- Theme change button -->
-
-                <i class="uil uil-moon change-theme" id="theme-button"></i>
-
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class="uil uil-apps"> </i>
-                </div>
-
-            </div>
-        </nav>
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="uil uil-apps"> </i>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <!--==================== MAIN ====================-->
     <main class="main">
-        <!--==================== HOME ====================-->
-        <section id="home" class="home section" data-scroll-index="0">
-            <div class="home__container container grid">
-                <div class="home__content grid">
-                    <div class="home__social">
-                        <a href="https://www.youtube.com/@EasyDigitaltda" target="_blank" class="home__social-icon">
-                            <i class="bi bi-youtube"></i>
-                        </a>
-                        <a href="https://www.instagram.com/easydigitalltda/" target="_blank" class="home__social-icon">
-                            <i class="uil uil-instagram"></i>
-                        </a>
-                        <a href="https://x.com/easydigitalltda" target="_blank" class="home__social-icon">
-                            <i class="bi bi-twitter-x"></i>
-                        </a>
-                        <a href="https://wa.me/5531971248902" target="_blank" class="home__social-icon">
-                            <i class="bx bxl-whatsapp"></i>
-                        </a>
-                    </div>
-
-                    <div class="home__img">
-                        <img src="assets/img/work/easy-fachada-predio.jpg" alt="">
-                    </div>
-
-                    <div class="home__data">
-                        <h1 class="home__title">Easy Digital!</h1>
-
-                        <h3 class="home__subtitle">O Futuro da Tecnologia ao Seu Alcance!</h3>
-
-                        <p class="home__description">Alto nível de experiência e conhecimento avançado produz um
-                            atendimento de qualidade.
-                        </p>
-
-                        <a href="#portfolio" class="button button--flex">
-                            <span>Nossa Missão</span>
-                            <i class="uil uil-message button__icon"></i>
-                        </a>
-                    </div>
-                </div>
+      <!--==================== HOME ====================-->
+      <section id="home" class="home section" data-scroll-index="0">
+        <div class="home__container container grid">
+          <div class="home__content grid">
+            <div class="home__social">
+              <a
+                href="https://www.youtube.com/@EasyDigitaltda"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/easydigitalltda/"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="uil uil-instagram"></i>
+              </a>
+              <a
+                href="https://x.com/easydigitalltda"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a
+                href="https://wa.me/5531998050608"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="bx bxl-whatsapp"></i>
+              </a>
             </div>
-        </section>
 
-        <!--==================== ABOUT ====================-->
-        <section id="about" class="about section" data-scroll-index="1">
-            <h2 class="section__title">Sobre nós</h2>
-            <h2 class="section__subtitle">Vamos além de fornecer equipamentos.</h2>
-
-            <div class="about__container container grid">
-                <img src="assets/img/troca-tonner-1000-667.jpg" alt="" class="about__img">
-
-                <div class="about__data">
-                    <p class="about__description">Nós entendemos que a tecnologia não é apenas uma ferramenta, mas sim
-                        um catalisador para a transformação dos negócios. Solução personalizada revoluciona 
-                        como sua empresa opera.
-                    </p>
-
-                    <div class="about__info">
-                        <div>
-                            <span class="about__info-title"><i class='bx bx-medal'></i></span>
-                            <span class="about__info-name">Prêmios <br> Nacionais</span>
-                        </div>
-
-                        <div>
-                            <span class="about__info-title">12+</span>
-                            <span class="about__info-name">Anos de <br> Experiência</span>
-                        </div>
-
-                        <div>
-                            <span class="about__info-title">Diversos</span>
-                            <span class="about__info-name">Clientes <br> Satisfeitos</span>
-                        </div>
-                    </div>
-
-                    <div class="about__buttons">
-                        <a download="APRESENTAÇÃO EASY DIGITAL.pdf" href="assets/files/APRESENTAÇÃO EASY DIGITAL.pdf"
-                            class="button button--flex"><span class=" bx-flashing-hover">
-                                Nossa Apresentação<i class="uil uil-download-alt button__icon"></i></span>
-                        </a>
-                    </div>
-
-                </div>
+            <div class="home__img">
+              <img
+                width="1920"
+                height="1080"
+                fetchpriority="high"
+                decoding="async"
+                src="assets/img/work/easy-fachada-predio.png"
+                alt="Easy Digital"
+              />
             </div>
-        </section>
 
-        <!--==================== SERVICE ====================-->
-        <section id="service" class="service section" data-scroll-index="2">
-            <h2 class="section__title">Serviços</h2>
-            <h2 class="section__subtitle">Outsourcing de equipamentos</h2>
+            <div class="home__data">
+              <h1 class="home__title">Easy Digital!</h1>
 
-            <div class="service_container container grid">
-                <div class="service-container">
-                    <div class="service-box">
-                        <img src="assets/img/woman-work-office-using-copy-freepik-1000.jpg" alt="">
+              <h3 class="home__subtitle">
+                Outsourcing, automação e suporte especializado para empresas!
+              </h3>
 
-                        <div class="service-Layer">
-                            <h4>Multifuncionais</h4>
-                            <P>Otimizam espaço e reduzem custos, unindo
-                                impressão, cópia, e digitalização em um só
-                                dispositivo. Eficiência e economia, escolha versátil prática e inteligente!
-                            </P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
+              <p class="home__description">
+                Reduza custos, aumente a produtividade e simplifique processos
+                com soluções corporativas desenvolvidas sob medida para sua
+                empresa..
+              </p>
 
-                    <div class="service-box">
-                        <img src="assets/img/work-secretary-scanner-freepik-1000.jpg" alt="">
-                        <div class="service-Layer">
-                            <h4>Scanners</h4>
-                            <P>Aumentam a produtividade, digitalizando
-                                com rapidez e qualidade facilitando o arquivamento e a
-                                organização de informações. Economia de espaço.</P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
-
-                    <div class="service-box">
-                        <img src="assets/img/close-up-standing-man-using-laptop-freepik-1000.jpg" alt="">
-                        <div class="service-Layer">
-                            <h4>Laptops</h4>
-                            <P>Flexibilidade, autonomia, trabalho em qualquer lugar. Potentes e
-                                versáteis, ideais para produtividade, estudos ou entretenimento, onde você
-                                estiver. </P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
-
-                    <div class="service-box">
-                        <img src="assets/img/prasopchok-QH_SAEYJW8Y-unsplash-640.jpg" alt="">
-                        <div class="service-Layer">
-                            <h4>Impressoras</h4>
-                            <P>Fundamentais para assegurar a produção de documentos com alta qualidade e
-                                precisão. Elas
-                                desempenham um papel essencial na manutenção da eficiência e organização.</P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
-
-                    <div class="service-box">
-                        <img src="assets/img/Impressora Etiq. de código de barras.jpg" alt="">
-                        <div class="service-Layer">
-                            <h4>Térmicas</h4>
-                            <P>Impressoras térmicas são essenciais para impressões rápidas e econômicas de
-                                recibos e etiquetas,
-                                sendo vital em varejo, logística e alimentação pelo baixo custo e
-                                versatilidade.</P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
-
-                    <div class="service-box">
-                        <img src="assets/img/close-up-scanning-box-1000.jpg" alt="">
-                        <div class="service-Layer">
-                            <h4>Leitores</h4>
-                            <P>Leitores de código de barras e QR code agilizam processos, melhoram a precisão em
-                                vendas e
-                                estoque, e facilitam pagamentos, tornando operações mais eficientes e seguras.
-                            </P>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <span class="link-freepik">Image by <a href="https://www.freepik.com" target="_blank">
-                        freepik</a>
-                </span>
-
+              <a href="#portfolio" class="button button--flex">
+                <span>Nossa Missão</span>
+                <i class="uil uil-message button__icon"></i>
+              </a>
             </div>
-        </section><!-- END / Service -->
+          </div>
+        </div>
+      </section>
 
-        <!--==================== SKILLS ====================-->
-        <section id="skills" class="skills section" data-scroll-index="3">
-            <h2 class="section__title">Soluções</h2>
-            <h2 class="section__subtitle">Somos especialistas certificados!</h2>
+      <!--==================== ABOUT ====================-->
+      <section id="about" class="about section" data-scroll-index="1">
+        <h2 class="section__title">Sobre nós</h2>
+        <h2 class="section__subtitle">Vamos além de fornecer equipamentos.</h2>
 
-            <div class="skills__container container grid">
+        <div class="about__container container grid">
+          <img
+            width="1000"
+            height="667"
+            loading="lazy"
+            decoding="async"
+            src="assets/img/troca-tonner-1000-667.webp"
+            alt="Troca de toner em uma impressora"
+            class="about__img"
+          />
+
+          <div class="about__data">
+            <p class="about__description">
+              Nós entendemos que a tecnologia não é apenas uma ferramenta, mas
+              sim um catalisador para a transformação dos negócios. Solução
+              personalizada revoluciona como sua empresa opera.
+            </p>
+
+            <div class="about__info">
+              <div>
+                <span class="about__info-title"
+                  ><i class="bx bx-medal"></i
+                ></span>
+                <span class="about__info-name"
+                  >Prêmios <br />
+                  Nacionais</span
+                >
+              </div>
+
+              <div>
+                <span class="about__info-title">12+</span>
+                <span class="about__info-name"
+                  >Anos de <br />
+                  Experiência</span
+                >
+              </div>
+
+              <div>
+                <span class="about__info-title">Diversos</span>
+                <span class="about__info-name"
+                  >Clientes <br />
+                  Satisfeitos</span
+                >
+              </div>
+            </div>
+
+            <div class="about__buttons">
+              <a
+                download="APRESENTAÇÃO EASY DIGITAL.pdf"
+                href="assets/files/APRESENTAÇÃO EASY DIGITAL.pdf"
+                class="button button--flex"
+                ><span class="bx-flashing-hover">
+                  Nossa Apresentação<i
+                    class="uil uil-download-alt button__icon"
+                  ></i
+                ></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== SERVICE ====================-->
+      <section id="service" class="service section" data-scroll-index="2">
+        <h2 class="section__title">Serviços</h2>
+        <h2 class="section__subtitle">Outsourcing de equipamentos</h2>
+
+        <div class="service_container container grid">
+          <div class="service-container">
+            <div class="service-box">
+              <img
+                width="700"
+                height="468"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/woman-work-office-using-copy-freepik-1000.webp"
+                alt="Mulher usando uma multifuncional no escritório"
+              />
+
+              <div class="service-Layer">
+                <h4>Multifuncionais</h4>
+                <p>
+                  Otimizam espaço e reduzem custos, unindo impressão, cópia, e
+                  digitalização em um só dispositivo. Eficiência e economia,
+                  escolha versátil prática e inteligente!
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+
+            <div class="service-box">
+              <img
+                width="700"
+                height="467"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/work-secretary-scanner-freepik-1000.webp"
+                alt="Secretária digitalizando documentos em um scanner"
+              />
+              <div class="service-Layer">
+                <h4>Scanners</h4>
+                <p>
+                  Aumentam a produtividade, digitalizando com rapidez e
+                  qualidade facilitando o arquivamento e a organização de
+                  informações. Economia de espaço.
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+
+            <div class="service-box">
+              <img
+                width="700"
+                height="452"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/close-up-standing-man-using-laptop-freepik-1000.webp"
+                alt="Homem em pé usando um laptop"
+              />
+              <div class="service-Layer">
+                <h4>Laptops</h4>
+                <p>
+                  Flexibilidade, autonomia, trabalho em qualquer lugar. Potentes
+                  e versáteis, ideais para produtividade, estudos ou
+                  entretenimento, onde você estiver.
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+
+            <div class="service-box">
+              <img
+                width="640"
+                height="427"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/prasopchok-QH_SAEYJW8Y-unsplash-640.jpg"
+                alt="Impressora em funcionamento"
+              />
+              <div class="service-Layer">
+                <h4>Impressoras</h4>
+                <p>
+                  Fundamentais para assegurar a produção de documentos com alta
+                  qualidade e precisão. Elas desempenham um papel essencial na
+                  manutenção da eficiência e organização.
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+
+            <div class="service-box">
+              <img
+                width="640"
+                height="427"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/Impressora Etiq. de código de barras.jpg"
+                alt="Impressora de etiquetas de código de barras"
+              />
+              <div class="service-Layer">
+                <h4>Térmicas</h4>
+                <p>
+                  Impressoras térmicas são essenciais para impressões rápidas e
+                  econômicas de recibos e etiquetas, sendo vital em varejo,
+                  logística e alimentação pelo baixo custo e versatilidade.
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+
+            <div class="service-box">
+              <img
+                width="700"
+                height="508"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/close-up-scanning-box-1000.webp"
+                alt="Leitor de código de barras escaneando uma caixa"
+              />
+              <div class="service-Layer">
+                <h4>Leitores</h4>
+                <p>
+                  Leitores de código de barras e QR code agilizam processos,
+                  melhoram a precisão em vendas e estoque, e facilitam
+                  pagamentos, tornando operações mais eficientes e seguras.
+                </p>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </div>
+            </div>
+          </div>
+
+          <span class="link-freepik"
+            >Image by
+            <a href="https://www.freepik.com" target="_blank" rel="noopener">
+              freepik</a
+            >
+          </span>
+        </div>
+      </section>
+      <!-- END / Service -->
+
+      <!--==================== SKILLS ====================-->
+      <section id="skills" class="skills section" data-scroll-index="3">
+        <h2 class="section__title">Soluções</h2>
+        <h2 class="section__subtitle">Somos especialistas certificados!</h2>
+
+        <div class="skills__container container grid">
+          <div>
+            <!--==================== SKILLS 1 ====================-->
+            <div class="skills__content skills__open">
+              <div class="skills__header">
+                <i class="bx bx-printer skills__icon"></i>
+
                 <div>
-                    <!--==================== SKILLS 1 ====================-->
-                    <div class="skills__content skills__open">
-                        <div class="skills__header">
-                            <i class="bx bx-printer skills__icon"></i>
-
-                            <div>
-                                <h2 class="skills__title">Impressão e Cópia</h2>
-                                <span class="skills__subtitle">PaperCut / NDD Certificado</span>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Controle</h3>
-                                    <span class="skills__number">Filas 97%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__controle"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Siga-me</h3>
-                                    <span class="skills__number">Liberação 98%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__sigame"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Acesso</h3>
-                                    <span class="skills__number">Permissões 100%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__acesso"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Auditoria</h3>
-                                    <span class="skills__number">Relatórios 65%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__auditoria"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!--==================== SKILLS 2 ====================-->
-
-                    <div class="skills__content skills__close">
-                        <div class="skills__header">
-                            <i class="bx bx-scan skills__icon"></i>
-
-                            <div>
-                                <h2 class="skills__title">Scanner</h2>
-                                <span class="skills__subtitle">Experiência Certificada</span>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Pasta</h3>
-                                    <span class="skills__number">Agilidade 94%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__pasta"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">E-mail</h3>
-                                    <span class="skills__number">Facilidade 83%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__mail"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">OCR</h3>
-                                    <span class="skills__number">Localização Textual 97%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__ocr"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Qualidade</h3>
-                                    <span class="skills__number">Legibilidade 98%</span>
-
-                                </div>
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__qualidade"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!--==================== SKILLS 3 ====================-->
-
-                    <div class="skills__content skills__close">
-                        <div class="skills__header">
-                            <i class="bx bx-scan skills__icon"></i>
-
-                            <div>
-                                <h2 class="skills__title">Térmicas</h2>
-                                <span class="skills__subtitle">Etiquetas / Adesivos</span>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Personalizado</h3>
-                                    <span class="skills__number">Variedades 97%</span>
-                                </div>
-
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__personalizado"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Direta</h3>
-                                    <span class="skills__number">Papel Térmico 88%</span>
-                                </div>
-
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__direta"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Códigos de Barra</h3>
-                                    <span class="skills__number">Qualidade 100%</span>
-                                </div>
-
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__barra"></div>
-                                </div>
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Etiquetas</h3>
-                                    <span class="skills__number">Versatilidade 96%</span>
-                                </div>
-
-                                <div class="skills__bar">
-                                    <div class="skills__percentage skills__etiquetas"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
+                  <h2 class="skills__title">Impressão e Cópia</h2>
+                  <span class="skills__subtitle"
+                    >PaperCut / NDD Certificado</span
+                  >
                 </div>
+
+                <i class="uil uil-angle-down skills__arrow"></i>
+              </div>
+
+              <div class="skills__list grid">
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Controle</h3>
+                    <span class="skills__number">Filas 97%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__controle"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Siga-me</h3>
+                    <span class="skills__number">Liberação 98%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__sigame"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Acesso</h3>
+                    <span class="skills__number">Permissões 100%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__acesso"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Auditoria</h3>
+                    <span class="skills__number">Relatórios 65%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__auditoria"></div>
+                  </div>
+                </div>
+              </div>
             </div>
-        </section>
 
-        <!--==================== QUALIFICATION ====================-->
-        <section id="suporte" class="qualification section" data-scroll-index="4">
-            <h2 class="section__title">Suporte</h2>
-            <h2 class="section__subtitle">Drivers & Softwares & Download</h2>
+            <!--==================== SKILLS 2 ====================-->
 
-            <div class="qualification__container container">
-                <div class="qualification__tabs">
-                    <div class="qualification__button button--flex qualification__active" data-target='#Drivers'>
-                        <i class="bx bxs-download qualification__icon"></i>
-                        Drivers
-                    </div>
+            <div class="skills__content skills__close">
+              <div class="skills__header">
+                <i class="bx bx-scan skills__icon"></i>
 
-                    <div class="qualification__button button--flex" data-target="#Softwares">
-                        <i class="uil uil-briefcase-alt qualification__icon"></i>
-                        Softwares
-                    </div>
+                <div>
+                  <h2 class="skills__title">Scanner</h2>
+                  <span class="skills__subtitle">Experiência Certificada</span>
                 </div>
 
-                <div class="qualification__sections">
-                    <!--==================== QUALIFICATION CONTENT 1 ====================-->
-                    <div class="qualification__content qualification__active" data-content id="Drivers">
-                        <!--==================== QUALIFICATION 1 ====================-->
-                        <div class="qualification__data">
-                            <div>
-                                <h3 class="qualification__title">Canon PCL6 V3.50</h3>
-                                <span class="qualification__subtitle">Windows</span>
-                                <div class="qualification__calendar">
-                                    <a download="GPlus_PCL6_Driver_V350_32_64_00.exe"
-                                        href="assets/files/drivers/GPlus_PCL6_Driver_V350_32_64_00.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
+                <i class="uil uil-angle-down skills__arrow"></i>
+              </div>
 
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 2 ====================-->
-                        <div class="qualification__data">
-                            <div></div>
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-
-                            <div>
-                                <h3 class="qualification__title">Epson</h3>
-                                <span class="qualification__subtitle">Windows</span>
-                                <div class="qualification__calendar">
-                                    <a download="Epson_WF6590_STD_X64_24703_AM"
-                                        href="assets/files/drivers/Epson_WF6590_STD_X64_24703_AM.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 3 ====================-->
-                        <div class="qualification__data">
-                            <div>
-                                <h3 class="qualification__title">GX-7010 1.04</h3>
-                                <span class="qualification__subtitle">Windows</span>
-                                <div class="qualification__calendar">
-                                    <a download="win-gx7000-1_04.exe"
-                                        href="assets/files/drivers/win-gx7000-1_04.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 4 ====================-->
-                        <div class="qualification__data">
-                            <div></div>
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <!-- <span class="qualification__line"></span> -->
-                            </div>
-
-                            <div>
-                                <h3 class="qualification__title">Kyocera 8.7.0917</h3>
-                                <span class="qualification__subtitle">Windows</span>
-                                <div class="qualification__calendar">
-                                    <a download="KX Driver 8.7.0917.zip" href="assets/files/drivers/KX Driver 8.7.0917.zip">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--==================== QUALIFICATION CONTENT 2 ====================-->
-                    <div class="qualification__content" data-content id="Softwares">
-                        <!--==================== QUALIFICATION 1 ====================-->
-                        <div class="qualification__data">
-                            <div>
-                                <h3 class="qualification__title">Anydesk v9.8.3</h3>
-                                <span class="qualification__subtitle">Acesso Remoto</span>
-                                <div class="qualification__calendar">
-                                    <a download="AnyDesk v9.8.3.exe" href="assets/files/softwares/AnyDesk v9.8.3.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 2 ====================-->
-                        <div class="qualification__data">
-                            <div></div>
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-
-                            <div>
-                                <h3 class="qualification__title">TeamViewer</h3>
-                                <span class="qualification__subtitle">Acesso Remoto</span>
-                                <div class="qualification__calendar">
-                                    <a download="TeamViewer_Setup_x64.exe"
-                                        href="assets/files/softwares/TeamViewer_Setup_x64.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 3 ====================-->
-                        <div class="qualification__data">
-                            <div>
-                                <h3 class="qualification__title">Canon Viewer v2.4</h3>
-                                <span class="qualification__subtitle">Acesso Painel</span>
-                                <div class="qualification__calendar">
-                                    <a download="Canon_remote_op_view-v240.exe"
-                                        href="assets/files/softwares/Canon_remoteopview-v240.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <span class="qualification__line"></span>
-                            </div>
-                        </div>
-
-                        <!--==================== QUALIFICATION 4 ====================-->
-                        <div class="qualification__data">
-                            <div></div>
-                            <div>
-                                <span class="qualification__rounder"></span>
-                                <!-- <span class="qualification__line"></span> -->
-                            </div>
-
-                            <div>
-                                <h3 class="qualification__title">PrintWayy v9.27</h3>
-                                <span class="qualification__subtitle">Monitorar Dispositivos</span>
-                                <div class="qualification__calendar">
-                                    <a download="PrintWayy_9_27.exe" href="assets/files/softwares/PrintWayy_9_27.exe">
-                                        <i class="bi bi-download"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+              <div class="skills__list grid">
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Pasta</h3>
+                    <span class="skills__number">Agilidade 94%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__pasta"></div>
+                  </div>
                 </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">E-mail</h3>
+                    <span class="skills__number">Facilidade 83%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__mail"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">OCR</h3>
+                    <span class="skills__number">Localização Textual 97%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__ocr"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Qualidade</h3>
+                    <span class="skills__number">Legibilidade 98%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__qualidade"></div>
+                  </div>
+                </div>
+              </div>
             </div>
-        </section>
 
-        <!--==================== PORTFOLIO ====================-->
-        <section id="portfolio" class="portfolio section" data-scroll-index="6">
+            <!--==================== SKILLS 3 ====================-->
 
-            <h2 class="section__title">Missão</h2>
-            <h2 class="section__subtitle">Compromisso inabalável com a excelência.</h2>
+            <div class="skills__content skills__close">
+              <div class="skills__header">
+                <i class="bx bx-scan skills__icon"></i>
 
-            <div class="portfolio__container container swiper-container">
-                <div class="swiper-wrapper">
-                    <!--==================== PORTFOLIO 1 ====================-->
-
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/mission/green-recycle-symbol-highlighted-digital-workspace-promoting-ecofriendly-policies.png"
-                            alt="" class="portfolio__img">
-
-                        <div class="portfolio_">
-                            <h3 class="portfolio__title">Inovação Sustentável</h3>
-                            <p class="portfolio__description">A Easy Digital alia tecnologia de ponta a práticas
-                                sustentáveis, oferecendo soluções que equilibram eficiência e responsabilidade
-                                ambiental.</p>
-                            <a download="APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                class="button button--flex button--small portfolio__button">
-                                Apresentação
-                                <i class="uil uil-arrow-right button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!--==================== PORTFOLIO 2 ====================-->
-
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/mission/suporte.png" alt="" class="portfolio__img">
-
-                        <div class="portfolio_">
-                            <h3 class="portfolio__title">Suporte Técnico Dedicado</h3>
-                            <p class="portfolio__description">Nossa equipe técnica garante precisão e agilidade,
-                                antecipando e resolvendo qualquer necessidade com expertise e comprometimento.</p>
-                            <a download="APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                class="button button--flex button--small portfolio__button">
-                                Apresentação
-                                <i class="uil uil-arrow-right button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!--==================== PORTFOLIO 3 ====================-->
-
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/mission/atendimento.jpg" alt="" class="portfolio__img">
-
-                        <div class="portfolio_">
-                            <h3 class="portfolio__title">Atendimento Personalizado</h3>
-                            <p class="portfolio__description">Cada cliente é único. Com atendimento pautado
-                                por uma compreensão profunda de suas demandas para soluções sob medida confiante.</p>
-                            <a download="APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
-                                class="button button--flex button--small portfolio__button">
-                                Apresentação
-                                <i class="uil uil-arrow-right button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
+                <div>
+                  <h2 class="skills__title">Térmicas</h2>
+                  <span class="skills__subtitle">Etiquetas / Adesivos</span>
                 </div>
 
-                <!-- add arrows-->
-                <div class="swiper-button-next">
-                    <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
+                <i class="uil uil-angle-down skills__arrow"></i>
+              </div>
+
+              <div class="skills__list grid">
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Personalizado</h3>
+                    <span class="skills__number">Variedades 97%</span>
+                  </div>
+
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__personalizado"></div>
+                  </div>
                 </div>
 
-                <div class="swiper-button-prev">
-                    <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Direta</h3>
+                    <span class="skills__number">Papel Térmico 88%</span>
+                  </div>
+
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__direta"></div>
+                  </div>
                 </div>
 
-                <!-- Add Pagination -->
-                <div class="swiper-pagination"></div>
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Códigos de Barra</h3>
+                    <span class="skills__number">Qualidade 100%</span>
+                  </div>
 
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__barra"></div>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__titles">
+                    <h3 class="skills__name">Etiquetas</h3>
+                    <span class="skills__number">Versatilidade 96%</span>
+                  </div>
+
+                  <div class="skills__bar">
+                    <div class="skills__percentage skills__etiquetas"></div>
+                  </div>
+                </div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!--==================== PROJECT IN MIND ====================-->
-        <section id="project" class="project section">
-            <div class="project__bg">
-                <div class="project__container container grid">
-                    <div class="project__data">
-                        <h2 class="project__title">Você tem alguma dúvida?</h2>
-                        <p class="project__description">Estamos prontos para ajudar com soluções inovadoras e
-                            personalizadas para o seu negócio. Otimize processos, aumente a produtividade e obtenha uma
-                            vantagem competitiva com a EasyDigital.</p>
-                            <h2 class="project__title">Entre em contato conosco e faça uma consulta!</h2>
-                            <a href="https://wa.me/5531971248902" target="_blank" rel="noopener" class="button button--flex button--white">Conversar via WhatsApp
-                                <i class="uil uil-message project__icon button__icon"></i></a>
-                    </div>
+      <!--==================== QUALIFICATION ====================-->
+      <section id="suporte" class="qualification section" data-scroll-index="4">
+        <h2 class="section__title">Suporte</h2>
+        <h2 class="section__subtitle">Drivers & Softwares & Download</h2>
 
-                    <img src="assets/img/work/easy-timbrado-color.jpg" alt="" class="project__img">
-
-                </div>
+        <div class="qualification__container container">
+          <div class="qualification__tabs">
+            <div
+              class="qualification__button button--flex qualification__active"
+              data-target="#Drivers"
+            >
+              <i class="bx bxs-download qualification__icon"></i>
+              Drivers
             </div>
-        </section>
 
-        <!--==================== CONTACT ME ====================-->
-        <section id="contact" class="contact section" data-scroll-index="5">
-            <h2 class="section__title">Fale Conosco</h2>
-            <h2 class="section__subtitle">Nos envie uma mensagem e a conversa será melhor!</h2>
-
-            <div class="contact__container container grid">
-                <div class="local">
-                    <!--  -->
-                    <div class="contact__information">
-                        <img src="assets/img/suporte-ao-cliente-de-ilustracao-de-design-plano-sem-fundo.png" alt="">
-                    </div>
-
-                    <div class="contact__information">
-                        <i class="uil uil-envelope contact__icon"></i>
-                        <div>
-                            <a href="mailto:comercial@easydigital.com.br?subject=Enviado do site">
-                                <h3 class="contact__title">E-mail</h3>
-                                <span class="contatc__subtitle">comercial@easydigital.com.br</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="contact__information">
-                        <i class="uil uil-map-marker contact__icon"></i>
-                        <div>
-                            <a href="https://maps.app.goo.gl/UKcr6xu4yXujBusGA" target="_blank" rel="noopener">
-                                <h3 class="contact__title">Localização</h3>
-                                <span class="contatc__subtitle">Av. Olinto Magalhães, 1869 - Dom Bosco <br>Belo Horizonte -
-                                    MG</span>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="contact__information">
-                        <i class='bx bxl-whatsapp contact__icon'></i>
-                        <div>
-                            <a href="https://wa.me/5531971248902" target="_blank" rel="noopener">
-                                <h3 class="contact__title">WhatsApp</h3>
-                                <span class="contatc__subtitle">+ 55 (31) 97124-8902</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="form">
-                    <form action="" class="contact-form grid" id="contact-form">
-                        <div class="contact__inputs grid">
-                            <div class="contact__content form-group">
-                                <label for="user_name" class="contact__label form-label">Nome</label>
-                                <input id="user_name" type="text" class="contact__input form-control" name="user_name"
-                                    placeholder="John Smith" required>
-                            </div>
-
-                            <div class="contact__content form-group">
-                                <label for="user_email" class="contact__label form-label">E-mail</label>
-                                <input id="user_email" type="email" class="contact__input form-control"
-                                    name="user_email" placeholder="jsmith@empresa.com" required>
-                            </div>
-                        </div>
-
-                        <div class="contact__content form-group">
-                            <label for="user_phone" class="contact__label form-label">Telefone</label>
-                            <input id="user_phone" type="text" class="contact__input form-control" name="user_phone"
-                                placeholder="(99)9999-9999" required>
-                        </div>
-
-                        <div class="contact__content form-group">
-                            <label for="user_subject" class="contact__label form-label">Assunto</label>
-                            <input id="user_subject" type="text" class="contact__input form-control" name="user_subject"
-                                placeholder="Multifuncionais" required>
-                        </div>
-
-                        <div class="contact__content form-group">
-                            <label for="user_message" class="contact__label form-label">Mensagem</label>
-                            <textarea id="user_message" cols="0" rows="7" class="contact__input form-control"
-                                name="user_message" placeholder="Escreva aqui sua mensagem!" required></textarea>
-                        </div>
-
-                        <div>
-                            <button class="button button--flex" type="submit">
-                                Enviar Mensagem
-                                <i class="uil uil-message button__icon"></i>
-                            </button>
-                        </div>
-                        <p id="contact-message" class="contact-message"></p>
-                    </form>
-                </div>
+            <div
+              class="qualification__button button--flex"
+              data-target="#Softwares"
+            >
+              <i class="uil uil-briefcase-alt qualification__icon"></i>
+              Softwares
             </div>
-        </section>
+          </div>
 
+          <div class="qualification__sections">
+            <!--==================== QUALIFICATION CONTENT 1 ====================-->
+            <div
+              class="qualification__content qualification__active"
+              data-content
+              id="Drivers"
+            >
+              <!--==================== QUALIFICATION 1 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Canon PCL6 V3.50</h3>
+                  <span class="qualification__subtitle">Windows</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="GPlus_PCL6_Driver_V350_32_64_00.exe"
+                      href="assets/files/drivers/GPlus_PCL6_Driver_V350_32_64_00.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 2 ====================-->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">Epson</h3>
+                  <span class="qualification__subtitle">Windows</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="Epson_WF6590_STD_X64_24703_AM"
+                      href="assets/files/drivers/Epson_WF6590_STD_X64_24703_AM.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 3 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">GX-7010 1.04</h3>
+                  <span class="qualification__subtitle">Windows</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="win-gx7000-1_04.exe"
+                      href="assets/files/drivers/win-gx7000-1_04.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 4 ====================-->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <!-- <span class="qualification__line"></span> -->
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">Kyocera 8.7.0917</h3>
+                  <span class="qualification__subtitle">Windows</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="KX Driver 8.7.0917.zip"
+                      href="assets/files/drivers/KX Driver 8.7.0917.zip"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--==================== QUALIFICATION CONTENT 2 ====================-->
+            <div class="qualification__content" data-content id="Softwares">
+              <!--==================== QUALIFICATION 1 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Anydesk v9.8.3</h3>
+                  <span class="qualification__subtitle">Acesso Remoto</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="AnyDesk v9.8.3.exe"
+                      href="assets/files/softwares/AnyDesk v9.8.3.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 2 ====================-->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">TeamViewer</h3>
+                  <span class="qualification__subtitle">Acesso Remoto</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="TeamViewer_Setup_x64.exe"
+                      href="assets/files/softwares/TeamViewer_Setup_x64.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 3 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Canon Viewer v2.4</h3>
+                  <span class="qualification__subtitle">Acesso Painel</span>
+                  <div class="qualification__calendar">
+                    <a
+                      download="Canon_remote_op_view-v240.exe"
+                      href="assets/files/softwares/Canon_remoteopview-v240.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 4 ====================-->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <!-- <span class="qualification__line"></span> -->
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">PrintWayy v9.27</h3>
+                  <span class="qualification__subtitle"
+                    >Monitorar Dispositivos</span
+                  >
+                  <div class="qualification__calendar">
+                    <a
+                      download="PrintWayy_9_27.exe"
+                      href="assets/files/softwares/PrintWayy_9_27.exe"
+                    >
+                      <i class="bi bi-download"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== PORTFOLIO ====================-->
+      <section id="portfolio" class="portfolio section" data-scroll-index="6">
+        <h2 class="section__title">Missão</h2>
+        <h2 class="section__subtitle">
+          Compromisso inabalável com a excelência.
+        </h2>
+
+        <div class="portfolio__container container swiper-container">
+          <div class="swiper-wrapper">
+            <!--==================== PORTFOLIO 1 ====================-->
+
+            <div class="portfolio__content grid swiper-slide">
+              <img
+                width="800"
+                height="448"
+                decoding="async"
+                src="assets/img/mission/reciclagem.webp"
+                alt="Reciclagem e sustentabilidade"
+                class="portfolio__img"
+              />
+
+              <div class="portfolio_">
+                <h3 class="portfolio__title">Inovação Sustentável</h3>
+                <p class="portfolio__description">
+                  A Easy Digital alia tecnologia de ponta a práticas
+                  sustentáveis, oferecendo soluções que equilibram eficiência e
+                  responsabilidade ambiental.
+                </p>
+                <a
+                  download="APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  class="button button--flex button--small portfolio__button"
+                >
+                  Apresentação
+                  <i class="uil uil-arrow-right button__icon"></i>
+                </a>
+              </div>
+            </div>
+
+            <!--==================== PORTFOLIO 2 ====================-->
+
+            <div class="portfolio__content grid swiper-slide">
+              <img
+                width="800"
+                height="448"
+                decoding="async"
+                src="assets/img/mission/suporte.webp"
+                alt="Suporte técnico"
+                class="portfolio__img"
+              />
+
+              <div class="portfolio_">
+                <h3 class="portfolio__title">Suporte Técnico Dedicado</h3>
+                <p class="portfolio__description">
+                  Nossa equipe técnica garante precisão e agilidade, antecipando
+                  e resolvendo qualquer necessidade com expertise e
+                  comprometimento.
+                </p>
+                <a
+                  download="APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  class="button button--flex button--small portfolio__button"
+                >
+                  Apresentação
+                  <i class="uil uil-arrow-right button__icon"></i>
+                </a>
+              </div>
+            </div>
+
+            <!--==================== PORTFOLIO 3 ====================-->
+
+            <div class="portfolio__content grid swiper-slide">
+              <img
+                src="assets/img/mission/atendimento.jpg"
+                alt="Atendimento ao cliente"
+                class="portfolio__img"
+              />
+
+              <div class="portfolio_">
+                <h3 class="portfolio__title">Atendimento Personalizado</h3>
+                <p class="portfolio__description">
+                  Cada cliente é único. Com atendimento pautado por uma
+                  compreensão profunda de suas demandas para soluções sob medida
+                  confiante.
+                </p>
+                <a
+                  download="APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  href="assets/files/APRESENTAÇÃO EASY DIGITAL.ppsx"
+                  class="button button--flex button--small portfolio__button"
+                >
+                  Apresentação
+                  <i class="uil uil-arrow-right button__icon"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- add arrows-->
+          <div class="swiper-button-next">
+            <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
+          </div>
+
+          <div class="swiper-button-prev">
+            <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
+          </div>
+
+          <!-- Add Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <!--==================== PROJECT IN MIND ====================-->
+      <section id="project" class="project section">
+        <div class="project__bg">
+          <div class="project__container container grid">
+            <div class="project__data">
+              <h2 class="project__title">Você tem alguma dúvida?</h2>
+              <p class="project__description">
+                Estamos prontos para ajudar com soluções inovadoras e
+                personalizadas para o seu negócio. Otimize processos, aumente a
+                produtividade e obtenha uma vantagem competitiva com a
+                EasyDigital.
+              </p>
+              <h2 class="project__title">
+                Entre em contato conosco e faça uma consulta!
+              </h2>
+              <a
+                href="https://wa.me/5531998050608"
+                target="_blank"
+                rel="noopener"
+                class="button button--flex button--white"
+                >Conversar via WhatsApp
+                <i class="uil uil-message project__icon button__icon"></i
+              ></a>
+            </div>
+
+            <img
+              width="800"
+              height="598"
+              loading="lazy"
+              decoding="async"
+              src="assets/img/work/easy-timbrado-color.webp"
+              alt="Papel timbrado da Easy Digital"
+              class="project__img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== CONTACT ME ====================-->
+      <section id="contact" class="contact section" data-scroll-index="5">
+        <h2 class="section__title">Fale Conosco</h2>
+        <h2 class="section__subtitle">
+          Nos envie uma mensagem e a conversa será melhor!
+        </h2>
+
+        <div class="contact__container container grid">
+          <div class="local">
+            <!--  -->
+            <div class="contact__information">
+              <img
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                src="assets/img/suporte-ao-cliente-de-ilustracao-de-design-plano-sem-fundo.webp"
+                alt="Ilustração de atendimento ao cliente"
+              />
+            </div>
+
+            <div class="contact__information">
+              <i class="uil uil-envelope contact__icon"></i>
+              <div>
+                <a
+                  href="mailto:comercial@easydigital.com.br?subject=Enviado do site"
+                >
+                  <h3 class="contact__title">E-mail</h3>
+                  <span class="contact__subtitle"
+                    >comercial@easydigital.com.br</span
+                  >
+                </a>
+              </div>
+            </div>
+
+            <div class="contact__information">
+              <i class="uil uil-map-marker contact__icon"></i>
+              <div>
+                <a
+                  href="https://maps.app.goo.gl/UKcr6xu4yXujBusGA"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <h3 class="contact__title">Localização</h3>
+                  <span class="contact__subtitle"
+                    >Av. Olinto Magalhães, 1869 - Dom Bosco <br />Belo Horizonte
+                    - MG</span
+                  >
+                </a>
+              </div>
+            </div>
+            <div class="contact__information">
+              <i class="bx bxl-whatsapp contact__icon"></i>
+              <div>
+                <a
+                  href="https://wa.me/5531998050608"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <h3 class="contact__title">WhatsApp</h3>
+                  <span class="contact__subtitle">+ 55 (31) 99805-0608</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="form">
+            <form action="" class="contact-form grid" id="contact-form">
+              <div class="contact__inputs grid">
+                <div class="contact__content form-group">
+                  <label for="user_name" class="contact__label form-label"
+                    >Nome</label
+                  >
+                  <input
+                    id="user_name"
+                    type="text"
+                    class="contact__input form-control"
+                    name="user_name"
+                    placeholder="Seu nome"
+                    required
+                  />
+                </div>
+
+                <div class="contact__content form-group">
+                  <label for="user_email" class="contact__label form-label"
+                    >E-mail</label
+                  >
+                  <input
+                    id="user_email"
+                    type="email"
+                    class="contact__input form-control"
+                    name="user_email"
+                    placeholder="jsmith@empresa.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="contact__content form-group">
+                <label for="user_phone" class="contact__label form-label"
+                  >Telefone</label
+                >
+                <input
+                  id="user_phone"
+                  type="tel"
+                  class="contact__input form-control"
+                  name="user_phone"
+                  placeholder="(31) 99999-9999"
+                  required
+                />
+              </div>
+
+              <div class="contact__content form-group">
+                <label for="user_subject" class="contact__label form-label"
+                  >Assunto</label
+                >
+                <input
+                  id="user_subject"
+                  type="text"
+                  class="contact__input form-control"
+                  name="user_subject"
+                  placeholder="Multifuncionais"
+                  required
+                />
+              </div>
+
+              <div class="contact__content form-group">
+                <label for="user_message" class="contact__label form-label"
+                  >Mensagem</label
+                >
+                <textarea
+                  id="user_message"
+                  cols="0"
+                  rows="7"
+                  class="contact__input form-control"
+                  name="user_message"
+                  placeholder="Escreva aqui sua mensagem!"
+                  required
+                ></textarea>
+              </div>
+
+              <div>
+                <button class="button button--flex" type="submit">
+                  Enviar Mensagem
+                  <i class="uil uil-message button__icon"></i>
+                </button>
+              </div>
+              <p id="contact-message" class="contact-message"></p>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!--==================== FOOTER ====================-->
     <footer class="footer">
-        <div class="footer__bg">
-            <div class="footer__container container grid">
-                <div>
-                    <img src="assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png" alt="">
-                    <h2 class="footer__title">Easy Digital</h2>
-                    <span class="footer__subtitle">Especialistas em Soluções tecnológicas para gestão de impressão e automação de processos empresariais.</span>
-                </div>
+      <div class="footer__bg">
+        <div class="footer__container container grid">
+          <div>
+            <img
+              src="assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png"
+              alt="Easy Digital"
+            />
+            <h2 class="footer__title">Easy Digital</h2>
+            <span class="footer__subtitle"
+              >Especialistas em Soluções tecnológicas para gestão de impressão e
+              automação de processos empresariais.</span
+            >
+          </div>
 
-                <ul class="footer__links">
-                    <li>
-                        <a href="#service" class="footer__link">Serviços</a>
-                    </li>
+          <ul class="footer__links">
+            <li>
+              <a href="#service" class="footer__link">Serviços</a>
+            </li>
 
-                    <li>
-                        <a href="#portfolio" class="footer__link">Missão</a>
-                    </li>
+            <li>
+              <a href="#portfolio" class="footer__link">Missão</a>
+            </li>
 
-                    <li>
-                        <a href="#suporte" class="footer__link">Suporte</a>
-                    </li>
-                    <li>
-                        <a href="https://app.printwayy.com/" target="_blank" class="footer__link">Portal</a>
-                    </li>
-                </ul>
+            <li>
+              <a href="#suporte" class="footer__link">Suporte</a>
+            </li>
+            <li>
+              <a
+                href="https://app.printwayy.com/"
+                target="_blank"
+                rel="noopener"
+                class="footer__link"
+                >Portal</a
+              >
+            </li>
+          </ul>
 
-                <div class="footer__socials">
-                    <a href="https://wa.me/5531971248902" target="_blank" rel="noopener"
-                        class="footer__social">
-                        <i class="bx bxl-whatsapp"></i>
-                    </a>
+          <div class="footer__socials">
+            <a
+              href="https://wa.me/5531998050608"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+            >
+              <i class="bx bxl-whatsapp"></i>
+            </a>
 
-                    <a href="https://www.youtube.com/@EasyDigitaltda" target="_blank" rel="noopener"
-                        class="footer__social">
-                        <i class="bi bi-youtube"></i>
-                    </a>
+            <a
+              href="https://www.youtube.com/@EasyDigitaltda"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+            >
+              <i class="bi bi-youtube"></i>
+            </a>
 
-                    <a href="https://www.instagram.com/easydigitalltda/" target="_blank" rel="noopener"
-                        class="footer__social">
-                        <i class="uil uil-instagram"></i>
-                    </a>
+            <a
+              href="https://www.instagram.com/easydigitalltda/"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+            >
+              <i class="uil uil-instagram"></i>
+            </a>
 
-                    <a href="https://x.com/easydigitalltda" target="_blank" rel="noopener" class="footer__social">
-                        <i class="bi bi-twitter-x"></i>
-                    </a>
+            <a
+              href="https://x.com/easydigitalltda"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+            >
+              <i class="bi bi-twitter-x"></i>
+            </a>
 
-                    <a href="download.html" class="footer__social">
-                        <i class="bi bi-cloud-arrow-down"></i>
-                    </a>
-                </div>
-            </div>
-
-            <p class="footer__copy">
-                <a href="#about" style="color:#fff;">Sobre</a> &nbsp;|&nbsp;
-                <a href="#contact" style="color:#fff;">Contato</a> &nbsp;|&nbsp;
-                <a href="privacidade.html" style="color:#fff;">Política de Privacidade</a>
-                <br><br>
-                Desenvolvido por &#169; Easy Digital
-                <br>
-                Todos os direitos reservados.
-            </p>
+            <a href="download.html" class="footer__social">
+              <i class="bi bi-cloud-arrow-down"></i>
+            </a>
+          </div>
         </div>
-    </footer>
 
+        <p class="footer__copy">
+          <a href="about.html" style="color: #fff">Sobre</a> &nbsp;|&nbsp;
+          <a href="contact.html" style="color: #fff">Contato</a> &nbsp;|&nbsp;
+          <a href="privacy.html" style="color: #fff">Política de Privacidade</a>
+          <br /><br />
+          Desenvolvido por &#169; Easy Digital
+          <br />
+          Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
     <!--==================== SCROLL TOP ====================-->
     <a href="#" class="scrollup" id="scroll-up">
-        <i class="uil uil-arrow-up scrollup__icon"></i>
+      <i class="uil uil-arrow-up scrollup__icon"></i>
     </a>
 
     <!--==================== SWIPER JS ====================-->
     <script src="assets/js/swiper-bundle.min.js"></script>
 
     <!--==================== Bootstrap JS ====================-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"
-        type="text/javascript"></script>
 
     <!--==================== JQuery  ====================-->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
     <!--==================== JS email ====================-->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
 
     <!--==================== Máscara de formulário ====================-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"
-        type="text/javascript"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"
+      type="text/javascript"
+    ></script>
 
     <!--==================== ScrollIt ====================-->
     <script src="assets/js/scrollIt.min.js"></script>
 
     <!--==================== MAIN JS ====================-->
     <script src="assets/js/main.js"></script>
-
-</body>
-
+  </body>
 </html>
