@@ -1363,6 +1363,7 @@ img {
   .home__img {
     order: 1;
     width: 100%;
+    max-width: 440px;
   }
 
   .home__data {
