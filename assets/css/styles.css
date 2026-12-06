@@ -1,13 +1,14 @@
+/*
+    Easy Digital 
+    Site v.3.5
+    Dezembro 2026
+*/
 /*==================== VARIABLES CSS ====================*/
 :root {
   --header-height: 2rem;
 
   /*========== Colors ==========*/
-  /* Change favorite color */
   --hue-color: 250;
-  /*Purple 250 - Green 142 - Blue 230 - Pink 340*/
-
-  /* HSL color mode */
   --first-color: hsl(var(--hue-color), 69%, 50%);
   --first-color-second: hsl(var(--hue-color), 69%, 61%);
   --first-color-alt: hsl(var(--hue-color), 57%, 53%);
@@ -23,8 +24,6 @@
 
   /*========== Font and typography ==========*/
   --body-font: "Poppins", sans-serif;
-
-  /* .5rem = 8px, 1rem = 16px, 1.5rem = 24px ... */
   --h1-font-size: 1.5rem;
   --h2-font-size: 1.25rem;
   --h3-font-size: 1.125rem;
@@ -37,7 +36,6 @@
   --font-semi-bold: 600;
 
   /*========== Margens Bottom ==========*/
-  /* .25rem = 4px, .5rem = 8px, .75rem = 12px ... */
   --mb-0-25: 0.25rem;
   --mb-0-5: 0.5rem;
   --mb-0-75: 0.75rem;
@@ -52,21 +50,8 @@
   --z-fixed: 100;
 }
 
-/* Font size for large devices */
-@media screen and (min-width: 968px) {
-  :root {
-    --h1-font-size: 2.25rem;
-    --h2-font-size: 1.5rem;
-    --h3-font-size: 1.25rem;
-    --normal-font-size: 1rem;
-    --small-font-size: 0.875rem;
-    --smaller-font-size: 0.813rem;
-  }
-}
-
 /*========== Variables Dark theme ==========*/
 body.dark-theme {
-  /* HSL color mode */
   --first-color-second: hsl(var(--hue-color), 30%, 8%);
   --title-color: hsl(var(--hue-color), 8%, 95%);
   --text-color: hsl(var(--hue-color), 8%, 45%);
@@ -177,7 +162,6 @@ img {
 }
 
 /*==================== NAV ====================*/
-
 .nav {
   max-width: 968px;
   height: var(--header-height);
@@ -203,20 +187,6 @@ img {
 
   &:hover {
     color: var(--first-color);
-  }
-}
-
-@media screen and (max-width: 767px) {
-  .nav__menu {
-    position: fixed;
-    bottom: -100%;
-    left: 0;
-    width: 100%;
-    background-color: var(--body-color);
-    padding: 2rem 1.5rem 4rem;
-    box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.15);
-    border-radius: 1.5rem 1.5rem 0 0;
-    transition: 0.3s;
   }
 }
 
@@ -253,11 +223,6 @@ img {
   &:hover {
     color: var(--first-color-alt);
   }
-}
-
-/* Show menu */
-.show-menu {
-  bottom: 0;
 }
 
 /* Active link */
@@ -326,7 +291,6 @@ img {
 }
 
 /*==================== BUTTONS ====================*/
-
 .button {
   display: inline-block;
   background-color: var(--first-color);
@@ -467,81 +431,6 @@ img {
 
 .service .link-freepik {
   padding: 0;
-}
-
-/* Responsive Section Services */
-@media (max-width: 666.98px) {
-  .service-Layer h4 {
-    font-size: 0.8rem;
-  }
-
-  .service-Layer p {
-    display: none;
-  }
-}
-
-@media (min-width: 667px) {
-  .service-Layer h4 {
-    font-size: 1.4rem;
-  }
-
-  .service-Layer p {
-    font-size: 0.9rem;
-  }
-}
-
-@media (min-width: 991.98px) {
-  .service-Layer h4 {
-    font-size: 3rem;
-  }
-
-  .service-Layer p {
-    font-size: 1.3rem;
-  }
-}
-
-@media (min-width: 1199.98px) {
-  .service-Layer h4 {
-    font-size: 2rem;
-  }
-
-  .service-Layer p {
-    font-size: 1rem;
-  }
-}
-
-@media (min-width: 1299.98px) {
-  .service-Layer h4 {
-    font-size: 2.25rem;
-  }
-
-  .service-Layer p {
-    font-size: 1.2rem;
-  }
-}
-
-/* Serviços em celular e telas de toque (sem "hover"):
-   o título aparece sempre, em uma faixa escura na base da foto */
-@media (hover: none), (max-width: 666.98px) {
-  .service-box .service-Layer {
-    transform: translateY(0);
-    justify-content: flex-end;
-    padding-bottom: 1rem;
-    background: linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.75));
-  }
-
-  .service-box:hover img {
-    transform: none;
-    opacity: 1;
-  }
-
-  .service-Layer h4 {
-    font-size: 1.1rem;
-  }
-
-  .service-Layer p {
-    display: none;
-  }
 }
 
 /*==================== SKILLS ====================*/
@@ -982,7 +871,29 @@ img {
   background-color: var(--text-color-light);
 }
 
-/*==================== MEDIA QUERIES ====================*/
+/* ==========================================================
+   ==================== MEDIA QUERIES =======================
+   ========================================================== */
+
+/* Mobile Menu Popup */
+@media screen and (max-width: 767px) {
+  .nav__menu {
+    position: fixed;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--body-color);
+    padding: 2rem 1.5rem 4rem;
+    box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 1.5rem 1.5rem 0 0;
+    transition: 0.3s;
+  }
+}
+
+/* Show menu */
+.show-menu {
+  bottom: 0;
+}
 
 /* For small devices */
 @media screen and (max-width: 350px) {
@@ -999,10 +910,6 @@ img {
     column-gap: 0;
   }
 
-  .home__content {
-    grid-template-columns: 0.25fr 3fr;
-  }
-
   .skills__title {
     font-size: var(--normal-font-size);
   }
@@ -1017,21 +924,143 @@ img {
   }
 }
 
-/* For medium devices */
-@media screen and (min-width: 568px) {
+/* Mobile - iPhone SE e compactos até 400px */
+@media screen and (max-width: 400px) {
   .home__content {
-    grid-template-columns: max-content 1fr 1fr;
-  }
-
-  .home__data {
-    grid-column: initial;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.8rem;
+    padding-top: 1.5rem;
   }
 
   .home__img {
     order: 1;
-    justify-self: center;
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
   }
 
+  .home__data {
+    order: 2;
+  }
+
+  .home__title {
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .home__subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .home__description {
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+    max-width: 100%;
+  }
+
+  .home__social {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    order: 3;
+    margin-top: 0.2rem;
+  }
+}
+
+/* Mobile - iPhone 16 Pro Max e celulares de 401px a 767px */
+@media screen and (min-width: 401px) and (max-width: 767px) {
+  .home__content {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    padding-top: 2.5rem;
+  }
+
+  .home__img {
+    order: 1;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .home__data {
+    order: 2;
+  }
+
+  .home__title {
+    font-size: 2.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .home__subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+  }
+
+  .home__description {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    max-width: 100%;
+  }
+
+  .home__social {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    order: 3;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Responsive Section Services */
+@media (max-width: 666.98px) {
+  .service-Layer h4 {
+    font-size: 0.8rem;
+  }
+
+  .service-Layer p {
+    display: none;
+  }
+}
+
+@media (hover: none), (max-width: 666.98px) {
+  .service-box .service-Layer {
+    transform: translateY(0);
+    justify-content: flex-end;
+    padding-bottom: 1rem;
+    background: linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.75));
+  }
+
+  .service-box:hover img {
+    transform: none;
+    opacity: 1;
+  }
+
+  .service-Layer h4 {
+    font-size: 1.1rem;
+  }
+
+  .service-Layer p {
+    display: none;
+  }
+}
+
+@media (min-width: 667px) {
+  .service-Layer h4 {
+    font-size: 1.4rem;
+  }
+
+  .service-Layer p {
+    font-size: 0.9rem;
+  }
+}
+
+/* For medium devices (a partir de 568px) */
+@media screen and (min-width: 568px) {
   .about__container,
   .portfolio__content,
   .project__container {
@@ -1057,6 +1086,17 @@ img {
   }
 }
 
+@media screen and (min-width: 576px) and (max-width: 991px) {
+  .project__description {
+    display: none;
+  }
+
+  .project__title {
+    margin-bottom: var(--mb-2);
+  }
+}
+
+/* For tablets & desktops (a partir de 768px) - Ajustado padding superior para o PC */
 @media screen and (min-width: 768px) {
   .skills__container {
     grid-template-columns: 1fr;
@@ -1078,11 +1118,11 @@ img {
   }
 
   .section {
-    padding: 6rem 0 2rem;
+    padding: 4rem 0 2rem; /* Reduzido levemente o padding geral para aproximar o "Sobre nós" */
   }
 
   .section__subtitle {
-    margin-bottom: 4rem;
+    margin-bottom: 3rem;
   }
 
   .header {
@@ -1101,12 +1141,10 @@ img {
     column-gap: 2rem;
   }
 
-  /* Coluna 1: Logo e descrição ficam alinhadas à esquerda */
   .footer__container > div:nth-child(1) {
     justify-self: start;
   }
 
-  /* Coluna 2: Links rápidos centralizados com bom espaçamento */
   .footer__container > div:nth-child(2) {
     justify-self: center;
   }
@@ -1114,10 +1152,9 @@ img {
   .footer__links {
     display: flex;
     flex-direction: row;
-    column-gap: 2.5rem; /* Aumenta o respiro entre os links */
+    column-gap: 2.5rem;
   }
 
-  /* Coluna 3: Ícones sociais perfeitamente alinhados à direita */
   .footer__socials {
     justify-self: flex-end;
     display: flex;
@@ -1131,7 +1168,7 @@ img {
   .footer__copy {
     margin-top: 4.5rem;
     font-size: 12px;
-    grid-column: 1 / -1; /* Faz o texto de copyright ocupar toda a largura embaixo */
+    grid-column: 1 / -1;
     text-align: center;
   }
 
@@ -1160,16 +1197,32 @@ img {
   }
 
   .home__container {
-    row-gap: 5rem;
+    row-gap: 3rem; /* Reduzido o espaço vertical para eliminar o vazio excessivo */
   }
 
+  /* Desktop layout ajustado (topo mais compacto para o PC) */
   .home__content {
-    padding-top: 5.5rem;
-    column-gap: 2rem;
+    grid-template-columns: 60px 1fr 1.3fr;
+    padding-top: 3.5rem; /* Reduzido de 5.5rem para diminuir a parte branca no topo do PC */
+    column-gap: 3rem;
+  }
+
+  .home__social {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .home__data {
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .home__img {
+    grid-column: 3;
+    grid-row: 1;
     width: 270px;
+    max-width: 100%;
+    justify-self: center;
   }
 
   .about__container {
@@ -1232,43 +1285,31 @@ img {
   .project__data {
     padding-top: 0.8rem;
   }
+}
 
-  .footer__container {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .footer__bg {
-    padding: 3rem 0 3.5rem;
-  }
-
-  .footer__links {
-    flex-direction: row;
-    column-gap: 2rem;
-    justify-content: center;
-  }
-
-  .footer__socials {
-    justify-self: flex-end;
-    justify-content: center;
-  }
-
-  .footer__copy {
-    margin-top: 4.5rem;
-    font-size: 12px;
+/* Font size for large devices */
+@media screen and (min-width: 968px) {
+  :root {
+    --h1-font-size: 2.25rem;
+    --h2-font-size: 1.5rem;
+    --h3-font-size: 1.25rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.875rem;
+    --smaller-font-size: 0.813rem;
   }
 }
 
-@media screen and (min-width: 576px) and (max-width: 991px) {
-  .project__description {
-    display: none;
+@media (min-width: 991.98px) {
+  .service-Layer h4 {
+    font-size: 3rem;
   }
 
-  .project__title {
-    margin-bottom: var(--mb-2);
+  .service-Layer p {
+    font-size: 1.3rem;
   }
 }
 
-/* For large devices */
+/* For large devices (a partir de 1024px) */
 @media screen and (min-width: 1024px) {
   .header,
   .main,
@@ -1280,10 +1321,10 @@ img {
     width: 350px;
   }
 
-  /* Afasta a barra de redes da borda só até onde a tela permite (máx. 6rem),
-     para ela nunca sair da área visível */
   .home__social {
-    transform: translateX(clamp(-6rem, calc((991.98px - 100vw) / 2 + 1rem), 0px));
+    transform: translateX(
+      clamp(-6rem, calc((991.98px - 100vw) / 2 + 1rem), 0px)
+    );
   }
 
   .portfolio__content {
@@ -1310,56 +1351,23 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-/* HERO EASY DIGITAL */
 
-@media screen and (min-width: 768px) {
-  .home__content {
-    grid-template-columns: 60px 1fr 1.3fr;
-    column-gap: 3rem;
+@media (min-width: 1199.98px) {
+  .service-Layer h4 {
+    font-size: 2rem;
   }
 
-  .home__social {
-    grid-column: 1;
-    grid-row: 1;
-  }
-
-  .home__data {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .home__img {
-    grid-column: 3;
-    grid-row: 1;
-    max-width: 100%;
+  .service-Layer p {
+    font-size: 1rem;
   }
 }
 
-@media screen and (max-width: 767px) {
-  .home__content {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    gap: 2rem;
+@media (min-width: 1299.98px) {
+  .service-Layer h4 {
+    font-size: 2.25rem;
   }
 
-  .home__social {
-    flex-direction: row;
-    justify-content: center;
-    order: 3;
-  }
-
-  .home__img {
-    order: 1;
-    width: 100%;
-    max-width: 440px;
-  }
-
-  .home__data {
-    order: 2;
-  }
-
-  .home__description {
-    max-width: 100%;
+  .service-Layer p {
+    font-size: 1.2rem;
   }
 }
