@@ -1,6 +1,6 @@
 /*
     Easy Digital 
-    Site v.3.5
+    Site v.3.6
     Dezembro 2026
 */
 /*==================== VARIABLES CSS ====================*/
@@ -1096,7 +1096,7 @@ img {
   }
 }
 
-/* For tablets & desktops (a partir de 768px) - Ajustado padding superior para o PC */
+/* For tablets & desktops (a partir de 768px) - Espaçamento otimizado para PC */
 @media screen and (min-width: 768px) {
   .skills__container {
     grid-template-columns: 1fr;
@@ -1118,11 +1118,11 @@ img {
   }
 
   .section {
-    padding: 4rem 0 2rem; /* Reduzido levemente o padding geral para aproximar o "Sobre nós" */
+    padding: 3.2rem 0 2rem; /* Reduzido para aproximar o "Sobre nós" e dar mais densidade */
   }
 
   .section__subtitle {
-    margin-bottom: 3rem;
+    margin-bottom: 2.5rem;
   }
 
   .header {
@@ -1197,13 +1197,13 @@ img {
   }
 
   .home__container {
-    row-gap: 3rem; /* Reduzido o espaço vertical para eliminar o vazio excessivo */
+    row-gap: 2.5rem; /* Evita espaçamento excessivo no topo do PC */
   }
 
-  /* Desktop layout ajustado (topo mais compacto para o PC) */
+  /* Desktop layout ajustado */
   .home__content {
     grid-template-columns: 60px 1fr 1.3fr;
-    padding-top: 3.5rem; /* Reduzido de 5.5rem para diminuir a parte branca no topo do PC */
+    padding-top: 3rem; /* Elimina o excesso de espaço em branco no topo */
     column-gap: 3rem;
   }
 
