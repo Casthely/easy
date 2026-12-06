@@ -1,6 +1,6 @@
 /*
     Easy Digital 
-    Site v.3.6
+    Site v.3.7
     Dezembro 2026
 */
 /*==================== VARIABLES CSS ====================*/
@@ -1096,7 +1096,7 @@ img {
   }
 }
 
-/* For tablets & desktops (a partir de 768px) - Espaçamento otimizado para PC */
+/* For tablets & desktops (a partir de 768px) - Layout e Rodapé Otimizados */
 @media screen and (min-width: 768px) {
   .skills__container {
     grid-template-columns: 1fr;
@@ -1118,7 +1118,7 @@ img {
   }
 
   .section {
-    padding: 3.2rem 0 2rem; /* Reduzido para aproximar o "Sobre nós" e dar mais densidade */
+    padding: 3.2rem 0 2rem;
   }
 
   .section__subtitle {
@@ -1135,38 +1135,38 @@ img {
     padding: 0 1rem;
   }
 
+  /* Rodapé refinado em 3 colunas estruturadas para PC */
   .footer__container {
-    grid-template-columns: repeat(3, 1fr);
-    align-items: center;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    align-items: start;
     column-gap: 2rem;
   }
 
-  .footer__container > div:nth-child(1) {
-    justify-self: start;
-  }
-
-  .footer__container > div:nth-child(2) {
-    justify-self: center;
+  .footer__data-col {
+    max-width: 320px;
   }
 
   .footer__links {
     display: flex;
-    flex-direction: row;
-    column-gap: 2.5rem;
+    flex-direction: column;
+    row-gap: 1rem;
+    justify-self: center;
   }
 
   .footer__socials {
     justify-self: flex-end;
     display: flex;
-    column-gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem; /* Espaçamento ideal para caberem juntos */
   }
 
-  .footer__bg {
-    padding: 3rem 0 3.5rem;
+  .footer__social {
+    font-size: 1.1rem; /* Tamanho levemente compactado para alinhar perfeitamente */
+    margin-right: 0;
   }
 
   .footer__copy {
-    margin-top: 4.5rem;
+    margin-top: 3.5rem;
     font-size: 12px;
     grid-column: 1 / -1;
     text-align: center;
@@ -1197,13 +1197,13 @@ img {
   }
 
   .home__container {
-    row-gap: 2.5rem; /* Evita espaçamento excessivo no topo do PC */
+    row-gap: 2.5rem;
   }
 
   /* Desktop layout ajustado */
   .home__content {
     grid-template-columns: 60px 1fr 1.3fr;
-    padding-top: 3rem; /* Elimina o excesso de espaço em branco no topo */
+    padding-top: 3rem;
     column-gap: 3rem;
   }
 
