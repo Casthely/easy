@@ -1,406 +1,713 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download de drivers e softwares | Easy Digital</title>
+    <meta
+      name="description"
+      content="Baixe drivers de impressoras (Canon, Epson, Kyocera), softwares de acesso remoto e firmwares de suporte da Easy Digital."
+    />
+    <link rel="canonical" href="https://easydigital.com.br/download.html" />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Download de drivers e softwares | Easy Digital</title>
-  <meta name="description" content="Baixe drivers de impressoras (Canon, Epson, Kyocera), softwares de acesso remoto e firmwares de suporte da Easy Digital.">
-  <link rel="canonical" href="https://easydigital.com.br/download.html">
+    <!-- Ícones (mesmos da página inicial) -->
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
 
-  <!-- Ícones (mesmos da página inicial) -->
-  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" />
+    <!-- CSS do site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/img/work/Easy-Digital-05-favicon-sem-fundo.png"
+    />
 
-  <!-- CSS do site -->
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <link rel="shortcut icon" href="assets/img/work/Easy-Digital-05-favicon-sem-fundo.png" />
+    <style>
+      .dl-wrap {
+        max-width: 760px;
+        margin: 0 auto;
+      }
 
-  <style>
-    .dl-wrap { max-width: 760px; margin: 0 auto; }
+      .dl-group {
+        margin-bottom: 2.5rem;
+      }
 
-    .dl-group { margin-bottom: 2.5rem; }
+      .dl-group__title {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: var(--h3-font-size);
+        margin-bottom: var(--mb-1);
+      }
 
-    .dl-group__title {
-      display: flex;
-      align-items: center;
-      gap: .5rem;
-      font-size: var(--h3-font-size);
-      margin-bottom: var(--mb-1);
-    }
+      .dl-group__title i {
+        color: var(--first-color);
+        font-size: 1.4rem;
+      }
 
-    .dl-group__title i { color: var(--first-color); font-size: 1.4rem; }
+      .dl-list {
+        display: grid;
+        gap: 0.75rem;
+      }
 
-    .dl-list { display: grid; gap: .75rem; }
+      .dl-item {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem 1rem;
+        background-color: var(--container-color);
+        padding: 1rem 1.25rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      }
 
-    .dl-item {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: .75rem 1rem;
-      background-color: var(--container-color);
-      padding: 1rem 1.25rem;
-      border-radius: .5rem;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, .15);
-    }
+      .dl-item__info {
+        flex: 1 1 14rem;
+      }
 
-    .dl-item__info { flex: 1 1 14rem; }
+      .dl-item__name {
+        font-size: var(--normal-font-size);
+        font-weight: var(--font-medium);
+      }
 
-    .dl-item__name {
-      font-size: var(--normal-font-size);
-      font-weight: var(--font-medium);
-    }
+      .dl-item__desc {
+        display: block;
+        font-size: var(--small-font-size);
+        color: var(--text-color-light);
+      }
 
-    .dl-item__desc {
-      display: block;
-      font-size: var(--small-font-size);
-      color: var(--text-color-light);
-    }
+      .dl-help {
+        text-align: center;
+        padding-top: 1rem;
+      }
 
-    .dl-help {
-      text-align: center;
-      padding-top: 1rem;
-    }
+      .dl-help p {
+        margin-bottom: var(--mb-1-5);
+      }
 
-    .dl-help p { margin-bottom: var(--mb-1-5); }
+      .dl-item .button:focus-visible,
+      .dl-help .button:focus-visible {
+        outline: 2px solid var(--title-color);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
 
-    .dl-item .button:focus-visible,
-    .dl-help .button:focus-visible {
-      outline: 2px solid var(--title-color);
-      outline-offset: 2px;
-    }
-  </style>
-</head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header id="header" class="header">
+      <nav class="nav container">
+        <a href="/" class="nav__logo align-items-center">Easy Digital</a>
 
-<body>
-  <!--==================== HEADER ====================-->
-  <header id="header" class="header">
-    <nav class="nav container">
-      <a href="/" class="nav__logo align-items-center">Easy Digital</a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list grid">
+            <li class="nav__item">
+              <a href="/" class="nav__link"
+                ><i class="uil uil-estate nav__icon"></i>Home</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="/#about" class="nav__link"
+                ><i class="uil uil-user nav__icon"></i>Easy</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="/#service" class="nav__link"
+                ><i class="uil uil-briefcase nav__icon"></i>Serviços</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="/#skills" class="nav__link"
+                ><i class="uil uil-file-alt nav__icon"></i>Soluções</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="/download.html" class="nav__link active-link"
+                ><i class="bx bxs-download nav__icon"></i>Download</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="/#contact" class="nav__link"
+                ><i class="uil uil-message nav__icon"></i>Contato</a
+              >
+            </li>
+          </ul>
 
-      <div class="nav__menu" id="nav-menu">
-        <ul class="nav__list grid">
-          <li class="nav__item"><a href="/" class="nav__link"><i class="uil uil-estate nav__icon"></i>Home</a></li>
-          <li class="nav__item"><a href="/#about" class="nav__link"><i class="uil uil-user nav__icon"></i>Easy</a></li>
-          <li class="nav__item"><a href="/#service" class="nav__link"><i class="uil uil-briefcase nav__icon"></i>Serviços</a></li>
-          <li class="nav__item"><a href="/#skills" class="nav__link"><i class="uil uil-file-alt nav__icon"></i>Soluções</a></li>
-          <li class="nav__item"><a href="/download.html" class="nav__link active-link"><i class="bx bxs-download nav__icon"></i>Download</a></li>
-          <li class="nav__item"><a href="/#contact" class="nav__link"><i class="uil uil-message nav__icon"></i>Contato</a></li>
-        </ul>
-
-        <i class="uil uil-times nav__close" id="nav-close"></i>
-      </div>
-
-      <div class="nav__btns">
-        <i class="uil uil-moon change-theme" id="theme-button"></i>
-        <div class="nav__toggle" id="nav-toggle"><i class="uil uil-apps"></i></div>
-      </div>
-    </nav>
-  </header>
-
-  <!--==================== MAIN ====================-->
-  <main class="main">
-    <section class="section">
-      <h1 class="section__title">Download</h1>
-      <p class="section__subtitle">Drivers, softwares e firmwares de suporte.</p>
-
-      <div class="container">
-        <div class="dl-wrap">
-
-          <!--==================== DRIVERS ====================-->
-          <div class="dl-group">
-            <h2 class="dl-group__title"><i class="bx bxs-chip"></i>Drivers</h2>
-            <div class="dl-list">
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Canon PCL6 V3.50</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (32 e 64 bits)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/GPlus_PCL6_Driver_V350_32_64_00.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Canon PCL6 V3.31</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (32 e 64 bits)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/GPlus_PCL6_Driver_V331_32_64_00.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Canon PCL6 V3.00</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (32 e 64 bits)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/Canon_GPlus_PCL6_Driver_V300_32_64_00.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Epson WF-6590</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (64 bits)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/Epson_WF6590_STD_X64_24703_AM.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">GX-7010 1.04</h3>
-                  <span class="dl-item__desc">Driver para Windows</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/win-gx7000-1_04.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">GX-7010 1.03</h3>
-                  <span class="dl-item__desc">Driver para Windows</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/win-gx7000-1_03.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Kyocera KX Driver 8.7.0917</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (arquivo ZIP)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/KX%20Driver%208.7.0917.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Kyocera KX Driver v8.5.2405</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (arquivo ZIP)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/KX_DRIVER_8.5.2405.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Kyocera KX Driver v8.4.1716</h3>
-                  <span class="dl-item__desc">Driver de impressão para Windows (arquivo ZIP)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/Kyocera_KX841716.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Konica Minolta BHC458i</h3>
-                  <span class="dl-item__desc">Driver PCL6 para Windows (64 bits, arquivo ZIP)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/Konica_BHC458IT5PCL6Winx64_11200EN.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Konica Minolta BHC554e</h3>
-                  <span class="dl-item__desc">Driver PCL6 para Windows (64 bits, arquivo ZIP)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/drivers/Konica_BHC554ePCL6Winx64_5400EN.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!--==================== SOFTWARES ====================-->
-          <div class="dl-group">
-            <h2 class="dl-group__title"><i class="uil uil-apps"></i>Softwares</h2>
-            <div class="dl-list">
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">AnyDesk v9.8.3</h3>
-                  <span class="dl-item__desc">Acesso remoto</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/softwares/AnyDesk%20v9.8.3.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">TeamViewer</h3>
-                  <span class="dl-item__desc">Acesso remoto</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/softwares/TeamViewer_Setup_x64.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Canon Viewer v2.4</h3>
-                  <span class="dl-item__desc">Acesso ao painel da impressora</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/softwares/Canon_remoteopview-v240.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">PrintWayy v9.27</h3>
-                  <span class="dl-item__desc">Monitoramento de dispositivos</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/softwares/PrintWayy_9_27.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Rufus 4.15</h3>
-                  <span class="dl-item__desc">Criação de pen drive inicializável (versão portátil)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/softwares/rufus-4.15p.exe" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!--==================== FIRMWARES ====================-->
-          <div class="dl-group">
-            <h2 class="dl-group__title"><i class="bx bxs-microchip"></i>Firmwares</h2>
-            <div class="dl-list">
-
-              <div class="dl-item">
-                <div class="dl-item__info">
-                  <h3 class="dl-item__name">Kyocera TASKalfa 6003i / 5003i / 4003i</h3>
-                  <span class="dl-item__desc">Firmware V2.20 (arquivo ZIP, 325 MB)</span>
-                </div>
-                <a class="button button--flex button--small" href="assets/files/firmwares/6003i5003i4003i%20Firmware%20v.2.20.zip" download>
-                  Baixar <i class="bi bi-download button__icon" aria-hidden="true"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!--==================== AJUDA ====================-->
-          <div class="dl-help">
-            <p>Não achou o que procura ou precisa de ajuda com a instalação?</p>
-            <a href="https://wa.me/5531971248902" target="_blank" rel="noopener" class="button button--flex">
-              Falar pelo WhatsApp <i class="bx bxl-whatsapp button__icon"></i>
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!--==================== FOOTER ====================-->
-  <footer class="footer">
-    <div class="footer__bg">
-      <div class="footer__container container grid">
-        <div>
-          <img src="assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png" alt="Easy Digital">
-          <h3 class="footer__title">Easy Digital</h3>
-          <span class="footer__subtitle">Especialistas em Soluções tecnológicas para gestão de impressão e automação de processos empresariais.</span>
+          <i class="uil uil-times nav__close" id="nav-close"></i>
         </div>
 
-        <ul class="footer__links">
-          <li><a href="/#service" class="footer__link">Serviços</a></li>
-          <li><a href="/#portfolio" class="footer__link">Missão</a></li>
-          <li><a href="/#suporte" class="footer__link">Suporte</a></li>
-          <li><a href="https://app.printwayy.com/" target="_blank" rel="noopener" class="footer__link">Portal</a></li>
-        </ul>
-
-        <div class="footer__socials">
-          <a href="https://wa.me/5531971248902" target="_blank" rel="noopener" class="footer__social" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
-          <a href="https://www.youtube.com/@EasyDigitaltda" target="_blank" rel="noopener" class="footer__social" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-          <a href="https://www.instagram.com/easydigitalltda/" target="_blank" rel="noopener" class="footer__social" aria-label="Instagram"><i class="uil uil-instagram"></i></a>
-          <a href="https://x.com/easydigitalltda" target="_blank" rel="noopener" class="footer__social" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-          <a href="/download.html" class="footer__social" aria-label="Downloads"><i class="bi bi-cloud-arrow-down"></i></a>
+        <div class="nav__btns">
+          <i class="uil uil-moon change-theme" id="theme-button"></i>
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="uil uil-apps"></i>
+          </div>
         </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <section class="section">
+        <h1 class="section__title">Download</h1>
+        <p class="section__subtitle">
+          Drivers, softwares e firmwares de suporte.
+        </p>
+
+        <div class="container">
+          <div class="dl-wrap">
+            <!--==================== DRIVERS ====================-->
+            <div class="dl-group">
+              <h2 class="dl-group__title">
+                <i class="bx bxs-chip"></i>Drivers
+              </h2>
+              <div class="dl-list">
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Canon PCL6 V3.50</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (32 e 64 bits)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/GPlus_PCL6_Driver_V350_32_64_00.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Canon PCL6 V3.31</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (32 e 64 bits)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/GPlus_PCL6_Driver_V331_32_64_00.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Canon PCL6 V3.00</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (32 e 64 bits)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/Canon_GPlus_PCL6_Driver_V300_32_64_00.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Epson WF-6590</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (64 bits)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/Epson_WF6590_STD_X64_24703_AM.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">GX-7010 1.04</h3>
+                    <span class="dl-item__desc">Driver para Windows</span>
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/win-gx7000-1_04.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">GX-7010 1.03</h3>
+                    <span class="dl-item__desc">Driver para Windows</span>
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/win-gx7000-1_03.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Kyocera KX Driver 8.7.0917</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (arquivo ZIP)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/KX%20Driver%208.7.0917.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Kyocera KX Driver v8.5.2405</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (arquivo ZIP)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/KX_DRIVER_8.5.2405.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Kyocera KX Driver v8.4.1716</h3>
+                    <span class="dl-item__desc"
+                      >Driver de impressão para Windows (arquivo ZIP)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/Kyocera_KX841716.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Konica Minolta BHC458i</h3>
+                    <span class="dl-item__desc"
+                      >Driver PCL6 para Windows (64 bits, arquivo ZIP)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/Konica_BHC458IT5PCL6Winx64_11200EN.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Konica Minolta BHC554e</h3>
+                    <span class="dl-item__desc"
+                      >Driver PCL6 para Windows (64 bits, arquivo ZIP)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/drivers/Konica_BHC554ePCL6Winx64_5400EN.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!--==================== SOFTWARES ====================-->
+            <div class="dl-group">
+              <h2 class="dl-group__title">
+                <i class="uil uil-apps"></i>Softwares
+              </h2>
+              <div class="dl-list">
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">AnyDesk v9.8.3</h3>
+                    <span class="dl-item__desc">Acesso remoto</span>
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/softwares/AnyDesk%20v9.8.3.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">TeamViewer</h3>
+                    <span class="dl-item__desc">Acesso remoto</span>
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/softwares/TeamViewer_Setup_x64.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Canon Viewer v2.4</h3>
+                    <span class="dl-item__desc"
+                      >Acesso ao painel da impressora</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/softwares/Canon_remoteopview-v240.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">PrintWayy v9.27</h3>
+                    <span class="dl-item__desc"
+                      >Monitoramento de dispositivos</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/softwares/PrintWayy_9_27.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">Rufus 4.15</h3>
+                    <span class="dl-item__desc"
+                      >Criação de pen drive inicializável (versão
+                      portátil)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/softwares/rufus-4.15p.exe"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!--==================== FIRMWARES ====================-->
+            <div class="dl-group">
+              <h2 class="dl-group__title">
+                <i class="bx bxs-microchip"></i>Firmwares
+              </h2>
+              <div class="dl-list">
+                <div class="dl-item">
+                  <div class="dl-item__info">
+                    <h3 class="dl-item__name">
+                      Kyocera TASKalfa 6003i / 5003i / 4003i
+                    </h3>
+                    <span class="dl-item__desc"
+                      >Firmware V2.20 (arquivo ZIP, 325 MB)</span
+                    >
+                  </div>
+                  <a
+                    class="button button--flex button--small"
+                    href="assets/files/firmwares/6003i5003i4003i%20Firmware%20v.2.20.zip"
+                    download
+                  >
+                    Baixar
+                    <i
+                      class="bi bi-download button__icon"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!--==================== AJUDA ====================-->
+            <div class="dl-help">
+              <p>
+                Não achou o que procura ou precisa de ajuda com a instalação?
+              </p>
+              <a
+                href="https://wa.me/5531998050608"
+                target="_blank"
+                rel="noopener"
+                class="button button--flex"
+              >
+                Falar pelo WhatsApp <i class="bx bxl-whatsapp button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__bg">
+        <div class="footer__container container grid">
+          <!-- Coluna 1: Logo e Descrição -->
+          <div class="footer__data-col">
+            <img
+              src="assets/img/work/Easy_Digital-05-navbar-brand-sem-fundo.png"
+              alt="Easy Digital"
+            />
+            <h2 class="footer__title">Easy Digital</h2>
+            <span class="footer__subtitle">
+              Especialistas em Soluções tecnológicas para gestão de impressão e
+              automação de processos empresariais.
+            </span>
+          </div>
+
+          <!-- Coluna 2: Links Rápidos -->
+          <ul class="footer__links">
+            <li><a href="#service" class="footer__link">Serviços</a></li>
+            <li><a href="#portfolio" class="footer__link">Missão</a></li>
+            <li><a href="#suporte" class="footer__link">Suporte</a></li>
+            <li>
+              <a
+                href="https://app.printwayy.com/"
+                target="_blank"
+                rel="noopener"
+                class="footer__link"
+                >Portal</a
+              >
+            </li>
+          </ul>
+
+          <!-- Coluna 3: Redes Sociais -->
+          <div class="footer__socials">
+            <a
+              href="https://wa.me/5531998050608"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+              ><i class="bx bxl-whatsapp"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/@EasyDigitaltda"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+              ><i class="bi bi-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/easydigitalltda/"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+              ><i class="uil uil-instagram"></i
+            ></a>
+            <a
+              href="https://x.com/easydigitalltda"
+              target="_blank"
+              rel="noopener"
+              class="footer__social"
+              ><i class="bi bi-twitter-x"></i
+            ></a>
+            <a href="download.html" class="footer__social"
+              ><i class="bi bi-cloud-arrow-down"></i
+            ></a>
+          </div>
+        </div>
+
+        <p class="footer__copy">
+          <a href="about.html">Sobre</a> &nbsp;|&nbsp;
+          <a href="contact.html">Contato</a> &nbsp;|&nbsp;
+          <a href="privacy.html">Política de Privacidade</a>
+          <br /><br />
+          Desenvolvido por &#169; Easy Digital
+          <br />
+          Todos os direitos reservados.
+        </p>
       </div>
+    </footer>
 
-      <p class="footer__copy">
-        <a href="./index.html/#about" style="color:#fff;">Sobre</a> &nbsp;|&nbsp;
-        <a href="./index.html/#contact" style="color:#fff;">Contato</a> &nbsp;|&nbsp;
-        <a href="privacidade.html" style="color:#fff;">Política de Privacidade</a>
-        <br><br>
-        Desenvolvido por &#169; Easy Digital
-        <br>
-        Todos os direitos reservados.
-      </p>
-    </div>
-  </footer>
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Voltar ao topo">
+      <i class="uil uil-arrow-up scrollup__icon"></i>
+    </a>
 
-  <a href="#" class="scrollup" id="scroll-up" aria-label="Voltar ao topo">
-    <i class="uil uil-arrow-up scrollup__icon"></i>
-  </a>
+    <!--==================== SCRIPT (menu, tema e rolagem) ====================-->
+    <script>
+      (function () {
+        var menu = document.getElementById("nav-menu");
+        var toggle = document.getElementById("nav-toggle");
+        var close = document.getElementById("nav-close");
+        var header = document.getElementById("header");
+        var up = document.getElementById("scroll-up");
+        var themeButton = document.getElementById("theme-button");
+        var darkTheme = "dark-theme";
+        var iconTheme = "uil-sun";
 
-  <!--==================== SCRIPT (menu, tema e rolagem) ====================-->
-  <script>
-    (function () {
-      var menu = document.getElementById('nav-menu');
-      var toggle = document.getElementById('nav-toggle');
-      var close = document.getElementById('nav-close');
-      var header = document.getElementById('header');
-      var up = document.getElementById('scroll-up');
-      var themeButton = document.getElementById('theme-button');
-      var darkTheme = 'dark-theme';
-      var iconTheme = 'uil-sun';
+        // Menu do celular
+        if (toggle)
+          toggle.addEventListener("click", function () {
+            menu.classList.add("show-menu");
+          });
+        if (close)
+          close.addEventListener("click", function () {
+            menu.classList.remove("show-menu");
+          });
+        document.querySelectorAll(".nav__link").forEach(function (a) {
+          a.addEventListener("click", function () {
+            menu.classList.remove("show-menu");
+          });
+        });
 
-      // Menu do celular
-      if (toggle) toggle.addEventListener('click', function () { menu.classList.add('show-menu'); });
-      if (close) close.addEventListener('click', function () { menu.classList.remove('show-menu'); });
-      document.querySelectorAll('.nav__link').forEach(function (a) {
-        a.addEventListener('click', function () { menu.classList.remove('show-menu'); });
-      });
-
-      // Tema claro / escuro (usa as mesmas chaves da página inicial)
-      try {
-        if (localStorage.getItem('selected-theme')) {
-          document.body.classList[localStorage.getItem('selected-theme') === 'dark' ? 'add' : 'remove'](darkTheme);
-          themeButton.classList[localStorage.getItem('selected-icon') === 'uil-moon' ? 'add' : 'remove'](iconTheme);
-        }
-      } catch (e) { }
-
-      themeButton.addEventListener('click', function () {
-        document.body.classList.toggle(darkTheme);
-        themeButton.classList.toggle(iconTheme);
+        // Tema claro / escuro (usa as mesmas chaves da página inicial)
         try {
-          localStorage.setItem('selected-theme', document.body.classList.contains(darkTheme) ? 'dark' : 'light');
-          localStorage.setItem('selected-icon', themeButton.classList.contains(iconTheme) ? 'uil-moon' : 'uil-sun');
-        } catch (e) { }
-      });
+          if (localStorage.getItem("selected-theme")) {
+            document.body.classList[
+              localStorage.getItem("selected-theme") === "dark"
+                ? "add"
+                : "remove"
+            ](darkTheme);
+            themeButton.classList[
+              localStorage.getItem("selected-icon") === "uil-moon"
+                ? "add"
+                : "remove"
+            ](iconTheme);
+          }
+        } catch (e) {}
 
-      // Sombra do cabeçalho e botão de voltar ao topo
-      window.addEventListener('scroll', function () {
-        header.classList[window.scrollY >= 80 ? 'add' : 'remove']('scroll-header');
-        up.classList[window.scrollY >= 560 ? 'add' : 'remove']('show-scroll');
-      }, { passive: true });
-    })();
-  </script>
-</body>
+        themeButton.addEventListener("click", function () {
+          document.body.classList.toggle(darkTheme);
+          themeButton.classList.toggle(iconTheme);
+          try {
+            localStorage.setItem(
+              "selected-theme",
+              document.body.classList.contains(darkTheme) ? "dark" : "light",
+            );
+            localStorage.setItem(
+              "selected-icon",
+              themeButton.classList.contains(iconTheme)
+                ? "uil-moon"
+                : "uil-sun",
+            );
+          } catch (e) {}
+        });
 
+        // Sombra do cabeçalho e botão de voltar ao topo
+        window.addEventListener(
+          "scroll",
+          function () {
+            header.classList[window.scrollY >= 80 ? "add" : "remove"](
+              "scroll-header",
+            );
+            up.classList[window.scrollY >= 560 ? "add" : "remove"](
+              "show-scroll",
+            );
+          },
+          { passive: true },
+        );
+      })();
+    </script>
+  </body>
 </html>
